@@ -152,7 +152,7 @@
             btnPay.innerText = "Memproses...";
             try {
                 // Tembak ke Vercel Anda, kirimkan UID agar Vercel tahu siapa yang bayar
-                const response = await fetch('https://VERCEL_ANDA.vercel.app/api/pay', {
+                const response = await fetch('https://tracking-camera-location.vercel.app/api/pay', {
                     method: 'POST',
                     headers: { 'Content-Type': 'application/json' },
                     body: JSON.stringify({ uid: currentUserUid })
