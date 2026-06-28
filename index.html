@@ -76,12 +76,15 @@
         import { getAuth, signInWithPopup, GoogleAuthProvider, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/10.8.0/firebase-auth.js";
         import { getFirestore, doc, getDoc } from "https://www.gstatic.com/firebasejs/10.8.0/firebase-firestore.js";
 
-        // ⚠️ GANTI DENGAN KONFIGURASI FIREBASE ANDA NANTI
+        // Konfigurasi Firebase yang telah diperbarui
         const firebaseConfig = {
-            apiKey: "API_KEY_ANDA",
-            authDomain: "DOMAIN_ANDA.firebaseapp.com",
-            projectId: "PROJECT_ID_ANDA",
-            firestoreDomain: "FIRESTORE_DOMAIN_ANDA"
+            apiKey: "AIzaSyA-G1GblRDX_jiEQKvpJ10Rl2F7VwYaKYA",
+            authDomain: "tracking-premium-cam.firebaseapp.com",
+            databaseURL: "https://tracking-premium-cam-default-rtdb.asia-southeast1.firebasedatabase.app",
+            projectId: "tracking-premium-cam",
+            storageBucket: "tracking-premium-cam.firebasestorage.app",
+            messagingSenderId: "402866526329",
+            appId: "1:402866526329:web:cb319d89060d223aac9ca8"
         };
 
         const app = initializeApp(firebaseConfig);
